@@ -281,3 +281,4 @@ When discussing WishSync during technical interviews, use these concepts to arti
 ## License
 
 This project is licensed under the MIT License. Developed for software engineering portfolio and interview demonstrations.
+

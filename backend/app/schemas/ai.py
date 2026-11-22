@@ -19,3 +19,4 @@ class GenerateWishResponse(BaseModel):
     source_memory_ids: List[int]
     is_fallback: bool
     prompt_preview: str
+

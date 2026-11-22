@@ -20,3 +20,4 @@ class MemoryEmbedding(Base):
 
     # Relationships
     memory = relationship("ContactMemory", back_populates="embeddings")
+

@@ -94,3 +94,4 @@ def get_dashboard_stats(
         "upcoming_birthdays": upcoming_contacts[:5],
         "recent_logs": logs_data
     }
+

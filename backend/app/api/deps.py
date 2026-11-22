@@ -48,3 +48,4 @@ def get_current_active_user(
 ) -> User:
     """Ensures user account is active."""
     return current_user
+

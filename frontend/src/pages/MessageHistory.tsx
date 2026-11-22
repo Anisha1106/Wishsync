@@ -173,3 +173,4 @@ export const MessageHistory: React.FC = () => {
     </div>
   );
 };
+

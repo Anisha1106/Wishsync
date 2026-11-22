@@ -94,3 +94,4 @@ def other_auth_headers(other_user) -> dict:
     """Return Authorization headers for other_user."""
     token = create_access_token(data={"sub": str(other_user.id), "email": other_user.email})
     return {"Authorization": f"Bearer {token}"}
+

@@ -76,3 +76,4 @@ def test_update_and_delete_contact(client, auth_headers):
     # Verify deleted
     get_del = client.get(f"/api/contacts/{contact_id}", headers=auth_headers)
     assert get_del.status_code == status.HTTP_404_NOT_FOUND
+

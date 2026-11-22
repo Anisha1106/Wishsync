@@ -138,3 +138,4 @@ class MemoryService:
         memory = MemoryService.get_memory_by_id(db, user, memory_id)
         db.delete(memory)
         db.commit()
+

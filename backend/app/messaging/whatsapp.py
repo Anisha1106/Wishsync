@@ -88,3 +88,4 @@ class WhatsAppCloudAdapter(MessagingAdapter):
                 success=False,
                 error_message=f"Network error calling Meta WhatsApp API: {str(exc)}"
             )
+

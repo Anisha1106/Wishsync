@@ -441,3 +441,4 @@ export const Integrations: React.FC = () => {
     </div>
   );
 };
+

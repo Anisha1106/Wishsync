@@ -63,3 +63,4 @@ def delete_memory(
     """Delete a memory and associated embeddings."""
     MemoryService.delete_memory(db, current_user, id)
     return None
+

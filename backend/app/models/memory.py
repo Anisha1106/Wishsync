@@ -23,3 +23,4 @@ class ContactMemory(Base):
     user = relationship("User", back_populates="memories")
     contact = relationship("Contact", back_populates="memories")
     embeddings = relationship("MemoryEmbedding", back_populates="memory", cascade="all, delete-orphan")
+

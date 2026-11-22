@@ -64,3 +64,4 @@ def delete_contact(
     """Delete contact and all associated memories, embeddings, and scheduled messages."""
     ContactService.delete_contact(db, current_user, id)
     return None
+

@@ -29,3 +29,4 @@ class ScheduledJob(Base):
     user = relationship("User", back_populates="scheduled_jobs")
     contact = relationship("Contact", back_populates="scheduled_jobs")
     message = relationship("BirthdayMessage", back_populates="scheduled_job")
+

@@ -33,3 +33,4 @@ def regenerate_message_endpoint(
     Regenerate a personalized birthday message with updated parameters or custom instructions.
     """
     return generate_wish(db, current_user, request)
+

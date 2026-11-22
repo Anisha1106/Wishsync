@@ -61,3 +61,4 @@ def test_memory_user_isolation(client, auth_headers, other_auth_headers):
         "content": "Sneaky unauthorized memory"
     }, headers=other_auth_headers)
     assert hack_res.status_code == status.HTTP_404_NOT_FOUND
+

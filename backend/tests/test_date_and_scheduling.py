@@ -97,3 +97,4 @@ def test_schedule_message_and_prevent_duplicates(client, auth_headers):
     # Verify no scheduled messages active
     list_after = client.get("/api/messages/scheduled", headers=auth_headers)
     assert len(list_after.json()) == 0
+

@@ -19,3 +19,4 @@ class PlatformStatusResponse(BaseModel):
     official_api_info: str
 
     model_config = ConfigDict(from_attributes=True)
+

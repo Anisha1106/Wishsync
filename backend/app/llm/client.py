@@ -130,3 +130,4 @@ def call_llm_sync(prompt: str, system_prompt: str = SYSTEM_PROMPT) -> str:
                 return ""
     except Exception:
         return ""
+

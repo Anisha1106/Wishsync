@@ -287,3 +287,4 @@ class SchedulingService:
         db.commit()
         db.refresh(msg)
         return SchedulingService._to_message_response(msg, contact)
+

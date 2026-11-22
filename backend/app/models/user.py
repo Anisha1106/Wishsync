@@ -22,3 +22,4 @@ class User(Base):
     platform_connections = relationship("PlatformConnection", back_populates="user", cascade="all, delete-orphan")
     birthday_messages = relationship("BirthdayMessage", back_populates="user", cascade="all, delete-orphan")
     scheduled_jobs = relationship("ScheduledJob", back_populates="user", cascade="all, delete-orphan")
+

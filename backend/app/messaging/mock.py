@@ -34,3 +34,4 @@ class MockAdapter(MessagingAdapter):
                 "note": "Delivered successfully via WishSync Sandbox Mock Adapter"
             }
         )
+

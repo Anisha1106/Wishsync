@@ -72,3 +72,4 @@ def generate_wish(
         is_fallback=is_fallback,
         prompt_preview=prompt
     )
+

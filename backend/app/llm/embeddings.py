@@ -98,3 +98,4 @@ def get_embedding_sync(text: str) -> List[float]:
                 return generate_fallback_embedding(text, settings.EMBEDDING_DIMENSION)
     except Exception:
         return generate_fallback_embedding(text, settings.EMBEDDING_DIMENSION)
+

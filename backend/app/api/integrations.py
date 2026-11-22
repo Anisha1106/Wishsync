@@ -158,3 +158,4 @@ def test_platform_connection(
     adapter = MessagingFactory.get_adapter(clean_platform)
     result = adapter.send_message(recipient=recipient, message=message, credentials=credentials)
     return result.to_dict()
+

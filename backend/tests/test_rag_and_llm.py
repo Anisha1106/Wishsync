@@ -97,3 +97,4 @@ def test_ai_generate_message_without_memories(client, auth_headers):
     assert "Watson" in data["generated_message"]
     assert data["tone"] == "professional"
     assert len(data["retrieved_memories"]) == 0
+

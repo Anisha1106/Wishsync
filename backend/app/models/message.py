@@ -45,3 +45,4 @@ class MessageLog(Base):
 
     # Relationships
     message = relationship("BirthdayMessage", back_populates="logs")
+

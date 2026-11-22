@@ -113,3 +113,4 @@ export interface DashboardStats {
   upcoming_birthdays: Contact[];
   recent_logs: MessageLog[];
 }
+

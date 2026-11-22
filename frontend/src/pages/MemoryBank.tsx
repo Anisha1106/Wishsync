@@ -208,3 +208,4 @@ export const MemoryBank: React.FC = () => {
     </div>
   );
 };
+

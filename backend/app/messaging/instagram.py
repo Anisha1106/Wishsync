@@ -78,3 +78,4 @@ class InstagramMessagingAdapter(MessagingAdapter):
                 success=False,
                 error_message=f"Network error calling Meta Instagram API: {str(exc)}"
             )
+

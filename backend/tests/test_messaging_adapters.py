@@ -78,3 +78,4 @@ def test_send_now_and_dashboard_stats(client, auth_headers):
     assert dash_data["total_contacts"] >= 1
     assert dash_data["sent_messages_count"] >= 1
     assert len(dash_data["recent_logs"]) >= 1
+

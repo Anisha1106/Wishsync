@@ -68,3 +68,4 @@ def build_rag_context(
     )
 
     return RAGContext(contact=contact, retrieved_chunks=chunks, query=query)
+

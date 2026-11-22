@@ -26,3 +26,4 @@ export const contactService = {
     await api.delete(`/contacts/${id}`);
   }
 };
+

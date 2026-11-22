@@ -177,3 +177,4 @@ export const BirthdayCalendar: React.FC = () => {
     </div>
   );
 };
+

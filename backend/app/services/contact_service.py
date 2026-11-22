@@ -111,3 +111,4 @@ class ContactService:
         contact = ContactService.get_contact_by_id(db, user, contact_id)
         db.delete(contact)
         db.commit()
+

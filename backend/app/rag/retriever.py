@@ -155,3 +155,4 @@ def retrieve_relevant_memories(
     # Sort descending by similarity
     scored_chunks.sort(key=lambda x: x[0], reverse=True)
     return [chunk for _, chunk in scored_chunks[:top_k]]
+

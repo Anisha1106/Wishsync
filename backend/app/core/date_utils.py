@@ -79,3 +79,4 @@ def is_birthday_today(birth_date: date, tz_name: str = "UTC") -> bool:
     if birth_date.month == 2 and birth_date.day == 29 and not is_leap_year(now_local.year):
         return now_local.month == 2 and now_local.day == 28
     return now_local.month == birth_date.month and now_local.day == birth_date.day
+

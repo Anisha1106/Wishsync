@@ -23,3 +23,4 @@ class PlatformConnection(Base):
 
     # Relationships
     user = relationship("User", back_populates="platform_connections")
+

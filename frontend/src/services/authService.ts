@@ -42,3 +42,4 @@ export const authService = {
     return !!localStorage.getItem('wishsync_token');
   }
 };
+

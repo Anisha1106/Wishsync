@@ -61,3 +61,4 @@ def test_get_me(client, auth_headers, test_user):
 def test_get_me_unauthorized(client):
     response = client.get("/api/auth/me")
     assert response.status_code == status.HTTP_401_UNAUTHORIZED
+

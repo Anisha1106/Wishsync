@@ -397,3 +397,4 @@ export const AIWishGenerator: React.FC = () => {
     </div>
   );
 };
+

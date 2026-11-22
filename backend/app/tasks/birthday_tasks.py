@@ -158,3 +158,4 @@ def deliver_birthday_message(self, job_id: int):
         return {"status": "failed", "error": str(exc)}
     finally:
         db.close()
+

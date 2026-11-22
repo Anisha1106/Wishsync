@@ -65,3 +65,4 @@ def split_text_into_chunks(
         chunks.append(" ".join(current_chunk))
 
     return chunks
+

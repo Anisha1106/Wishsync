@@ -110,3 +110,4 @@ def mark_as_copied(
     db.refresh(msg)
     contact = db.query(Contact).filter(Contact.id == msg.contact_id).first()
     return SchedulingService._to_message_response(msg, contact)
+

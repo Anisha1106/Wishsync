@@ -22,3 +22,4 @@ class MessagingFactory:
             return cls._adapters[clean_name]
         # Fallback to mock adapter for manual or unsupported platforms
         return cls._adapters["mock"]
+

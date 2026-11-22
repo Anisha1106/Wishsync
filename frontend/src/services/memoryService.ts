@@ -21,3 +21,4 @@ export const memoryService = {
     await api.delete(`/memories/${id}`);
   }
 };
+

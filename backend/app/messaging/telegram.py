@@ -75,3 +75,4 @@ class TelegramAdapter(MessagingAdapter):
                 success=False,
                 error_message=f"Network error communicating with Telegram API: {str(exc)}"
             )
+

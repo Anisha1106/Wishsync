@@ -47,3 +47,4 @@ class MessagingAdapter(ABC):
     def verify_credentials(self, credentials: Dict[str, Any]) -> bool:
         """Verify validity of platform credentials with the official API."""
         pass
+
