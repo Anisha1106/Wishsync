@@ -7,6 +7,15 @@ from sqlalchemy import pool
 
 from alembic import context
 
+# If executed directly by accident with `python env.py`, provide helpful message
+if __name__ == "__main__":
+    print("\nℹ️  Notice: alembic/env.py is an internal Alembic migration script.")
+    print("👉 To run migrations, use the Alembic CLI:")
+    print("   cd backend && alembic upgrade head\n")
+    print("👉 To start the FastAPI server:")
+    print("   cd backend && uvicorn app.main:app --reload --port 8000\n")
+    sys.exit(0)
+
 # Add backend directory to sys.path
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
