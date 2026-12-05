@@ -257,28 +257,3 @@ pytest -v
 
 ---
 
-## 2026 Fresher Technical Interview Preparation Guide
-
-When discussing WishSync during technical interviews, use these concepts to articulate architectural decisions:
-
-### 1. "Why did you implement a custom RAG pipeline instead of using LangChain or LlamaIndex?"
-> *"I deliberately built the retrieval and generation pipeline in pure Python to demonstrate a first-principles understanding of vector embeddings, similarity search, and context formatting. LangChain adds substantial abstraction overhead and makes debugging difficult. By managing the chunking, cosine distance computation via pgvector, and prompt templates directly in Python, the pipeline is faster, easier to inspect, and completely transparent."*
-
-### 2. "How does pgvector perform similarity search?"
-> *"In PostgreSQL, pgvector represents high-dimensional embeddings as dense vector data types. In WishSync, we store 1536-dimensional embeddings and query them using the cosine distance operator (`<=>`). Cosine similarity is calculated as $1 - \text{cosine\_distance}$. We index vectors with IVFFlat or HNSW indexes for sub-millisecond retrieval and always filter by `user_id` and `contact_id` in the `WHERE` clause before sorting."*
-
-### 3. "How do you handle timezones and leap years for 12:00 AM delivery?"
-> *"Every contact record includes an IANA timezone identifier (e.g., `America/New_York`, `Asia/Kolkata`). When calculating the scheduled delivery time, the application finds midnight in the contact's local timezone and converts that localized timestamp to UTC. For contacts born on February 29, the system detects whether the target year is a leap year; if not, it automatically shifts delivery to February 28, guaranteeing the person receives their wish on the final day of February without missing an annual cycle."*
-
-### 4. "How do you ensure messages are not sent twice if the worker restarts?"
-> *"We implement database-level idempotency. The `scheduled_jobs` table has a composite unique constraint on `(contact_id, target_year)`. When Celery Beat runs its 60-second periodic scan, it queries pending jobs whose UTC delivery timestamp is due, transitions their status to `executing` within a database transaction, and enqueues the worker task. Once sent, the status is marked `completed` and logged in `message_logs`. If the application restarts, completed jobs are never re-evaluated."*
-
-### 5. "Why did you choose Telegram and official Meta APIs instead of WhatsApp Web automation?"
-> *"Unofficial automation using browser scraping or reverse-engineered WebSockets violates WhatsApp's Terms of Service, leads to immediate phone number bans, and is fragile in production. WishSync follows enterprise engineering standards by integrating only official developer APIs: Telegram Bot API, Meta WhatsApp Business Cloud API, and Meta Instagram Graph API. For personal accounts without API access, WishSync provides a manual-copy fallback rather than pretending a message was delivered."*
-
----
-
-## License
-
-This project is licensed under the MIT License. Developed for software engineering portfolio and interview demonstrations.
-
